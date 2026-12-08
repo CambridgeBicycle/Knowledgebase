@@ -20,6 +20,7 @@ nav:
     - MassCEC E-Bike Vouchers 2025: massvoucher.md
     - Cambridge E-Bike Vouchers 2025: cambridgevoucher.md
     - MA Tax Free holiday weekend: taxfree.md
+    - Writing the smop: smop.md
 #   - Opening/Closing procedure ROUGH DRAFT: clopen.md
 #   - Annual inventory OUTLINE : annualinv.md
 
@@ -50,3 +51,5 @@ plugins:
    - glightbox:
       zoomable: true
    - search:
+   - encryptcontent:
+#      global_password: 'donkey'

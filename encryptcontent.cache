@@ -1,0 +1,5 @@
+kdf_iterations: 100000
+obfuscate: {}
+password:
+  donkey: 1c376eb70e4c7fceedd4e7408cca1b78c840ad86816248a226382137d122a2ad;c7ecdb0b5a5219194472b47ed7e2adc7;d22f115abd6b44f9985037cfb39d6e1ab2db87a470d3e1081196562d420b8e41
+userpass: {}
