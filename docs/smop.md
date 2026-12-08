@@ -39,7 +39,7 @@ The email subject line should start with CB SMOP and include the date and day of
 * Product information or education
 * Orders placed with vendors
 * Orders received from vendors, and notes if a shipment arrives and is not fully received.
-* Any issues, outstanding tasks or problems with merch, merchandising or special-orders, etc.
+* Any issues, outstanding tasks or problems with merchandise, merchandising or special-orders, etc.
 * Presentation or display adjustments
 
 ### Ops
@@ -76,8 +76,39 @@ We want the number in the SMOP to represent the amount of incoming cash from ***
 ![image](images/smop_payment_pending2.png)
 
 
-Notable sales transactions
-Bike sales along with the number of accessories sold at the same time
-A rough dollar estimate of service sales
-Other notable sales including big repairs, significant P&A or custom builds
-returns 
+* ##### Notable sales
+
+	* Bikes
+
+		The data for bike sales (with addons), service sales, and the other stuff that falls under this category can all be found in the 'Lines' report, though this part requires a bit more sifting through the results than other reports do. 
+
+
+		This report will autopopulate with all the individual line items that got rung up today. It usually sorts by item price, so bike sales are almost always near the top, though you'll often have to scroll down a bit for kids bikes or used bikes. 
+
+
+		For a bike sale, click on the link in the 'ID' column to bring up the transaction in Lightspeed. Note the employee who sold the bike on the first page, and then goto to 'Lines' submenu on the left to see everything on the sale. We want to have a count of how many accessories were sold with the bike (excluding labor). 
+
+		![image](images/smop_transact.png)
+
+	<br>
+
+	* Service sales
+
+		We want to have a rough idea of how much of our sales were service vs things sold on the salesfloor, but there's no single report that will show us this. 
+
+		* To get this info, first change the 'Line Types' dropdown to 'Work Order'. This will only show workorders that were rung up today. 
+		* Grab the 'Total w/ Tax' number at the bottom of the report.
+		* Scan the report to make sure that there are no bike sales in this report that were workorders. If there are, click on the transaction ID of the bike sale(s) and get the total for those transaction(s) and then subtract that number from the earlier total.
+		* Change the Line Type to 'Normal'. This will exclude workorders and special orders from the report. Change the 'Tags' field to 'labor' (You can do this with the Categories menu too, but it's a lot slower). This report will give you all the labor charges for the day that weren't on a workorder (i.e. Walk-in service). Add the number in the Total w/tax to the previous total. I usually add an approximation of what I think the walk-in small parts would be as well (i.e. If we sold around ten flats as walk-ins I'll try to add $100 to the total, but I wouldn't run another report). Round to the nearest hundred dollars or so. 
+
+
+	* Other notable sales
+
+		 This is just quick mention of sales that stand out to you, if any. If any particular SKU or category seemed to get a lot more business than usual for instance, or if there was a very expensive P&A purchase, or if a very large repair like a custom build got picked up.
+
+
+### Merch: [Items ordered by vendor], [Items received by vendor]
+
+
+### Personnel: [staff attendance and punctuality], [any problems or concerns among staff, conflicts, performance issues etc.], [new hires or staffing level concerns, training, coaching or promotions]
+
