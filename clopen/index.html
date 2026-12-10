@@ -1,14 +1,12 @@
-<!DOCTYPE html>
-<html class="writer-html5" lang="en" >
-<head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <link rel="shortcut icon" href="../img/favicon.ico" />
+<!DOCTYPE html><html class="writer-html5" lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="shortcut icon" href="../img/favicon.ico">
     <title>Opening/Closing procedures - CB Training docs</title>
-    <link rel="stylesheet" href="../css/theme.css" />
-    <link rel="stylesheet" href="../css/theme_extra.css" />
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/theme_extra.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css">
     
       <script>
         // Current page data
@@ -22,11 +20,12 @@
     <![endif]-->
       <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
       <script>hljs.highlightAll();</script> 
- <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
-    html.glightbox-open { overflow: initial; height: 100%; }
-    .gslide-title { margin-top: 0px; user-select: text; }
-    .gslide-desc { color: #666; user-select: text; }
-    .gslide-image img { background: white; }</style> <script src="../assets/javascripts/glightbox.min.js"></script></head>
+<link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+        </style></head>
 
 <body class="wy-body-for-nav" role="document">
 
@@ -36,8 +35,8 @@
       <div class="wy-side-nav-search">
           <a href=".." class="icon icon-home"> CB Training docs
         </a><div role="search">
-  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
-      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here">
   </form>
 </div>
       </div>
@@ -85,6 +84,8 @@
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../taxfree/">MA Tax Free holiday weekend</a>
                   </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../smop/">Writing the smop</a>
+                  </li>
               </ul>
       </div>
     </div>
@@ -104,7 +105,7 @@
     <li class="wy-breadcrumbs-aside">
     </li>
   </ul>
-  <hr/>
+  <hr>
 </div>
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
             <div class="section" itemprop="articleBody">
@@ -113,14 +114,14 @@
 <h3 id="opening-register">Opening register</h3>
 <p>To open the register in the morning, go to the Sales screen and hit open register. Open Register 1. It will prompt you to enter the cash total in the register. There <em>should</em> be a receipt left over from the previous day's count-out in the printer. If so, enter the amount in the 'Cash' row and 'Counted' column. </p>
 <p>If the receipt is missing, you can get that information from a 'Register - Closing Counts' report. Make sure that you select the correct register and date!</p>
-<p><a class="glightbox" href="../images/clopen1.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="image" src="../images/clopen1.png" /></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/clopen1.png" data-desc-position="bottom"><img alt="image" src="../images/clopen1.png"></a></p>
 <p>Register 2 is opened with a count of $0, as we only use it for credit/debit transactions. </p>
 <p>After the registers are open, we want to lock them to their computers (Lightspeed will frequently jump between the registers if they aren't locked, which really complicates the closing procedure). Go to Sales, hit 'Switch Register'. Underneath each Register is an checkbox that says 'Lock', you want to mark Register 1 as locked while using the front cash-wrap computer and lock Register 2 to the Service computer.</p>
 <h3 id="counting-out-the-register">Counting out the register</h3>
 <p>You should have access to a Google spreadsheet for the month's daily register closeouts. Enter today's date, the day of the week, your name, and a very brief description of the weather. The 'Square' column is a bit misleading - it represents all payments not reflected in Lightspeed. When we have to ring someone up through Square (When Lightspeed goes down or at off-site events) we try to ring those sales through as checks later the same day. So unless it's a very rare situation, the 'Square' column should almost always be $0. </p>
 <p>Go to 'Sales', and hit 'Close Register.' It will start the count-out process for the register that you are currently attached to - pay attention, as it can get switched fairly easily. </p>
 <p>Get the amount from the 'Totals' row and 'Payments' column and enter it onto the Closeout spreadsheet under the appropriate column. If you copy and paste, you may need to remove the formatting(by copy and pasting it into another field) or it can break the macros in the spreadsheet. </p>
-<p><a class="glightbox" href="../images/clopen2.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="image" src="../images/clopen2.png" /></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/clopen2.png" data-desc-position="bottom"><img alt="image" src="../images/clopen2.png"></a></p>
 <p>Enter the total # of each bill and coin from the cash register into the corresponding fields on the far right of the screen. Enter the total <em>amount</em> of cash in the petty cash/change box in the 'Extra' field. The total will hopefully match the 'Total Remaining'  column in the cash row. </p>
 <p>If the counts' don't match (within reason, like more than a few cents), you'll need to figure out where the discrepancy is. The usual issues are a payout (such as a bank run) that hasn't been entered in Lightspeed, cash transactions being accidentally rung up on Register 2, or miss-counting the drawer.</p>
 <p>If you can't rectify it yourself, ask for help if another keyholder is around. Otherwise, note it in the 'Notes' field of the closeout doc.</p>
@@ -132,7 +133,7 @@
     <label for="full-name">Name (Optional)</label>
     <input type="text" name="name" id="full-name" placeholder="Name (Optional)">
     <label for="Pagename">Page Name</label>
-    <input type="text" name="Pagename" id="Pagename" placeholder="Which page is this about?" required=""></textarea>
+    <input type="text" name="Pagename" id="Pagename" placeholder="Which page is this about?" required="">
     <label for="Feedback">Feedback</label>
     <textarea rows="4" name="Feedback" id="Feedback" placeholder="What's on your mind?" required=""></textarea>
     <input type="hidden" name="_subject" id="email-subject" value="Feedback Form Submission">
@@ -272,5 +273,7 @@
         });
     </script>
 
-<script>const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});</script></body>
-</html>
+
+
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+</script></body></html>

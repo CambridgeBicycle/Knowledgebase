@@ -1,14 +1,12 @@
-<!DOCTYPE html>
-<html class="writer-html5" lang="en" >
-<head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <link rel="shortcut icon" href="../img/favicon.ico" />
+<!DOCTYPE html><html class="writer-html5" lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="shortcut icon" href="../img/favicon.ico">
     <title>Creating and Importing item cards - CB Training docs</title>
-    <link rel="stylesheet" href="../css/theme.css" />
-    <link rel="stylesheet" href="../css/theme_extra.css" />
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/theme_extra.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css">
     
       <script>
         // Current page data
@@ -22,11 +20,12 @@
     <![endif]-->
       <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
       <script>hljs.highlightAll();</script> 
- <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
-    html.glightbox-open { overflow: initial; height: 100%; }
-    .gslide-title { margin-top: 0px; user-select: text; }
-    .gslide-desc { color: #666; user-select: text; }
-    .gslide-image img { background: white; }</style> <script src="../assets/javascripts/glightbox.min.js"></script></head>
+<link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+        </style></head>
 
 <body class="wy-body-for-nav" role="document">
 
@@ -36,8 +35,8 @@
       <div class="wy-side-nav-search">
           <a href=".." class="icon icon-home"> CB Training docs
         </a><div role="search">
-  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
-      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here">
   </form>
 </div>
       </div>
@@ -67,7 +66,7 @@
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../receiving/">Receiving and Purchase Orders</a>
                   </li>
-                  <li class="toctree-l1 current"><a class="reference internal current" href="./">Creating and Importing item cards</a>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Creating and Importing item cards</a>
     <ul class="current">
     <li class="toctree-l2"><a class="reference internal" href="#best-practices">Best practices</a>
     </li>
@@ -99,6 +98,8 @@
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../taxfree/">MA Tax Free holiday weekend</a>
                   </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../smop/">Writing the smop</a>
+                  </li>
               </ul>
       </div>
     </div>
@@ -119,7 +120,7 @@
     <li class="wy-breadcrumbs-aside">
     </li>
   </ul>
-  <hr/>
+  <hr>
 </div>
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
             <div class="section" itemprop="articleBody">
@@ -133,25 +134,25 @@ The description should include the brand name, item name, and any descriptors (l
 <p>The search results will show up in two different tabs. The left tab will show you matching results already in our inventory (if any) and the right tab will be all matching results from all our vendor catalogs.</p>
 <p>You want to make sure that you're selecting the right item, from the right vendor. The vendor you select should usually be the name of the vendor we order from. It gets confusing, as some companies have obsolete catalogs available through Lightspeed or the product is carried by many distributors. For example, searches for a Cane Creek headset product will return 10 results, all for the same product. 
 Usually the correct answer for what catalog to pick is QBP, J&amp;B, or the manufacturer's name. </p>
-<p><a class="glightbox" href="../images/catalogresults.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="image" src="../images/catalogresults.png" /></a>   </p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/catalogresults.png" data-desc-position="bottom"><img alt="image" src="../images/catalogresults.png"></a>   </p>
 <p>Once you know which item to import, hit the 'Import' button on the far left of that row. It should open up the item card for the new item. Most of the fields should auto-fill, but you'll need to set the Category nearly every time. Verify that the cost (from our distributor) is accurate, as well as the 'Default Price' and the name (Make it readable and match as close as possible to other)</p>
-<p><a class="glightbox" href="../images/itemcard.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="image" src="../images/itemcard.png" /></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/itemcard.png" data-desc-position="bottom"><img alt="image" src="../images/itemcard.png"></a></p>
 <h3 id="creating-item-cards-from-scratch">Creating item cards from scratch</h3>
 <p>You'll very rarely create item cards from scratch, but occasionally it'll be necessary if an item isn't in any vendor catalogs and there isn't a similar item to duplicate. 
-Go to 'Inventory' from the main Lightspeed menu, and click on 'New Item'. A blank item card will be created. At a minimum, we want to have a description, UPC if there is a barcode on the item, a category, brand, our cost and the price we'll sell it at. The description should include the brand name, item name, and any descriptors (like size or color if it comes in multiple variations). Only 45 characters will print out on the price tag, so be sure that important things (like a bike's size) aren't in that section. It can be helpful to look at similar items, especially from the same manufacturer, to get an idea of how to name an item. Capitalize appropriately!<br />
-<a class="glightbox" href="../images/itemfromscratch.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="image" src="../images/itemfromscratch.png" /></a></p>
+Go to 'Inventory' from the main Lightspeed menu, and click on 'New Item'. A blank item card will be created. At a minimum, we want to have a description, UPC if there is a barcode on the item, a category, brand, our cost and the price we'll sell it at. The description should include the brand name, item name, and any descriptors (like size or color if it comes in multiple variations). Only 45 characters will print out on the price tag, so be sure that important things (like a bike's size) aren't in that section. It can be helpful to look at similar items, especially from the same manufacturer, to get an idea of how to name an item. Capitalize appropriately!<br>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/itemfromscratch.png" data-desc-position="bottom"><img alt="image" src="../images/itemfromscratch.png"></a></p>
 <h3 id="creating-a-box-assembly">Creating a box assembly</h3>
 <p>When we order bulk products that we sell in smaller units, we create two items for that. The 'box' item will be the one that shows up in vendor catalogs and our purchase orders. The single item will be the one that gets sold. Import the box item as normal, add '(Do not sell)' to the beginning of the description, and change the type to 'Box'. Make sure that the default price is not set to $0, we prefer something outrageously high so that this item doesn't get rung up on accident and screw up the inventory. We generally remove the UPC and EAN from the box item, so that we can use the barcode on the bulk box to ring up an item. Hit 'Save Changes', and then go to the 'Box' section on the left side of the screen.
 If the item that we'll be selling singles of has already been created, you can search for it on the right hand side. Otherwise, underneath that it will prompt you to create an item and allow you to edit the description and the number of items per box. 
-<a class="glightbox" href="../images/boxitem.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="image" src="../images/boxitem.png" /></a></p>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/boxitem.png" data-desc-position="bottom"><img alt="image" src="../images/boxitem.png"></a></p>
 <h3 id="creating-a-matrix">Creating a Matrix</h3>
 <p>Goto inventory
 New Matrix, upper right in green
 You'll be prompted to enter all the shared values, cost, and price. We want all the fields filled out on this page.
 The attributes drop down will allow you to select the types of attributes that will differentiate the items in the matrix.
-<a class="glightbox" href="../images/matrix.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="image" src="../images/matrix.png" /></a> 
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/matrix.png" data-desc-position="bottom"><img alt="image" src="../images/matrix.png"></a> 
 After you hit Save changes for the first time, the attributes fields will populate and you can start filling them in. 
-<a class="glightbox" href="../images/matrix2.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="image" src="../images/matrix2.png" /></a></p>
+<a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/matrix2.png" data-desc-position="bottom"><img alt="image" src="../images/matrix2.png"></a></p>
 <h3 id="creating-a-new-item-by-duplicating">Creating a new item by duplicating</h3>
 <p>If a new item needs to be added that shares <em>most</em> characteristics of another item but isn't available from a vendors' catalog and isn't appropriate for a matrix type item, you can duplicate an item. From an item card, hit the 'Duplicate' button in the top right corner. That will create an item with all of the same characteristics as the original, except it will remove the UPC, SKUs, and Vendor IDs from the new item. The name will also have 'Copy of' added to the old name. </p>
               
@@ -161,7 +162,7 @@ After you hit Save changes for the first time, the attributes fields will popula
     <label for="full-name">Name (Optional)</label>
     <input type="text" name="name" id="full-name" placeholder="Name (Optional)">
     <label for="Pagename">Page Name</label>
-    <input type="text" name="Pagename" id="Pagename" placeholder="Which page is this about?" required=""></textarea>
+    <input type="text" name="Pagename" id="Pagename" placeholder="Which page is this about?" required="">
     <label for="Feedback">Feedback</label>
     <textarea rows="4" name="Feedback" id="Feedback" placeholder="What's on your mind?" required=""></textarea>
     <input type="hidden" name="_subject" id="email-subject" value="Feedback Form Submission">
@@ -287,10 +288,10 @@ After you hit Save changes for the first time, the attributes fields will popula
   <span class="rst-current-version" data-toggle="rst-current-version">
     
     
-      <span><a href="../receiving/" style="color: #fcfcfc">&laquo; Previous</a></span>
+      <span><a href="../receiving/" style="color: #fcfcfc">« Previous</a></span>
     
     
-      <span><a href="../b2c/" style="color: #fcfcfc">Next &raquo;</a></span>
+      <span><a href="../b2c/" style="color: #fcfcfc">Next »</a></span>
     
   </span>
 </div>
@@ -305,5 +306,7 @@ After you hit Save changes for the first time, the attributes fields will popula
         });
     </script>
 
-<script>const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});</script></body>
-</html>
+
+
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+</script></body></html>

@@ -1,14 +1,12 @@
-<!DOCTYPE html>
-<html class="writer-html5" lang="en" >
-<head>
-    <meta charset="utf-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <link rel="shortcut icon" href="../img/favicon.ico" />
+<!DOCTYPE html><html class="writer-html5" lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="shortcut icon" href="../img/favicon.ico">
     <title>Bike sales - CB Training docs</title>
-    <link rel="stylesheet" href="../css/theme.css" />
-    <link rel="stylesheet" href="../css/theme_extra.css" />
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+    <link rel="stylesheet" href="../css/theme.css">
+    <link rel="stylesheet" href="../css/theme_extra.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css">
     
       <script>
         // Current page data
@@ -22,11 +20,12 @@
     <![endif]-->
       <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
       <script>hljs.highlightAll();</script> 
- <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
-    html.glightbox-open { overflow: initial; height: 100%; }
-    .gslide-title { margin-top: 0px; user-select: text; }
-    .gslide-desc { color: #666; user-select: text; }
-    .gslide-image img { background: white; }</style> <script src="../assets/javascripts/glightbox.min.js"></script></head>
+<link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+        </style></head>
 
 <body class="wy-body-for-nav" role="document">
 
@@ -36,8 +35,8 @@
       <div class="wy-side-nav-search">
           <a href=".." class="icon icon-home"> CB Training docs
         </a><div role="search">
-  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
-      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here">
   </form>
 </div>
       </div>
@@ -71,7 +70,7 @@
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../b2c/">Online Bike sale pickups</a>
                   </li>
-                  <li class="toctree-l1 current"><a class="reference internal current" href="./">Bike sales</a>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Bike sales</a>
     <ul class="current">
     <li class="toctree-l2"><a class="reference internal" href="#checkout-procedure">Checkout procedure</a>
     </li>
@@ -93,6 +92,8 @@
                   </li>
                   <li class="toctree-l1"><a class="reference internal" href="../taxfree/">MA Tax Free holiday weekend</a>
                   </li>
+                  <li class="toctree-l1"><a class="reference internal" href="../smop/">Writing the smop</a>
+                  </li>
               </ul>
       </div>
     </div>
@@ -113,7 +114,7 @@
     <li class="wy-breadcrumbs-aside">
     </li>
   </ul>
-  <hr/>
+  <hr>
 </div>
           <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
             <div class="section" itemprop="articleBody">
@@ -124,7 +125,7 @@
 <p>All of our bikes are serialized items in Lightspeed, so it will prompt you to enter the serial number and won't let you finish the sale without it. The serial number <em>should</em> be both saved in Lightspeed and written down on the price tag for the bike. If not, grab it off the bottom bracket shell.</p>
 <p>If Lightspeed doesn't prompt you for the serial, it was likely imported or created incorrectly. If possible, open up the <a href="\Knowledgebase\itemcard">item card</a>, change the item type to 'Serialized', and enter the serial number before proceeding.</p>
 <p>You can select the serial number by clicking on the white search field labeled 'Scan or type a serial number'. If your serial is not on the list or there are no serial numbers entered for that bike (happens occasionally when bikes are received in a rush) you can add the serial yourself. </p>
-<p><a class="glightbox" href="../images/bikesale1.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="image" src="../images/bikesale1.png" /></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/bikesale1.png" data-desc-position="bottom"><img alt="image" src="../images/bikesale1.png"></a></p>
 <p>If a bike that's sold isn't leaving the shop within a few hours (usually because we're installing quite a few accessories, the customer isn't ready to take it home, or it needs to be <a href="\Knowledgebase\specorder">special ordered</a>), we prefer to not fully close out the sale and instead take the full payment as a <a href="\deposit">deposit</a> on a <a href="\Knowledgebase\workorder">workorder</a>. This makes it significantly easier to keep track of until it leaves the shop.</p>
 <p>If the customer is taking the bike immediately, you can finish the sale like any other and hand the bike over to the mechanics for an out-the-door check.</p>
 <h3 id="out-the-door-check">Out the door check</h3>
@@ -140,7 +141,7 @@ For all new bikes we sell, we offer 1 free tune-up within the first year of purc
     <label for="full-name">Name (Optional)</label>
     <input type="text" name="name" id="full-name" placeholder="Name (Optional)">
     <label for="Pagename">Page Name</label>
-    <input type="text" name="Pagename" id="Pagename" placeholder="Which page is this about?" required=""></textarea>
+    <input type="text" name="Pagename" id="Pagename" placeholder="Which page is this about?" required="">
     <label for="Feedback">Feedback</label>
     <textarea rows="4" name="Feedback" id="Feedback" placeholder="What's on your mind?" required=""></textarea>
     <input type="hidden" name="_subject" id="email-subject" value="Feedback Form Submission">
@@ -266,10 +267,10 @@ For all new bikes we sell, we offer 1 free tune-up within the first year of purc
   <span class="rst-current-version" data-toggle="rst-current-version">
     
     
-      <span><a href="../b2c/" style="color: #fcfcfc">&laquo; Previous</a></span>
+      <span><a href="../b2c/" style="color: #fcfcfc">« Previous</a></span>
     
     
-      <span><a href="../return/" style="color: #fcfcfc">Next &raquo;</a></span>
+      <span><a href="../return/" style="color: #fcfcfc">Next »</a></span>
     
   </span>
 </div>
@@ -284,5 +285,7 @@ For all new bikes we sell, we offer 1 free tune-up within the first year of purc
         });
     </script>
 
-<script>const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});</script></body>
-</html>
+
+
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+</script></body></html>
