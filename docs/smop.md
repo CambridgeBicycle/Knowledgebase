@@ -1,7 +1,3 @@
-#---
-#password: donkey
-#---
-
 # SMOP Guidelines
 
 ## SMOP Communication Basics
