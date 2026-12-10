@@ -48,8 +48,9 @@ theme:
   name: readthedocs
   custom_dir: overrides
 plugins:
+   - search:
    - glightbox:
       zoomable: true
-   - search:
-   - encryptcontent:
+#   - encryptcontent:
+
 #      global_password: 'donkey'
